@@ -44,10 +44,15 @@
       "reactCompiler": true
     },
     "extra": {
-      "router": {},
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
       "eas": {
-        "projectId": "fa1e0781-3a7c-4956-90ef-d49456dbd992"
+        "projectId": "02a934c8-38fa-41a8-91f7-7cfb57df830a"
       }
-    }
+    },
+    "owner": "appsilence"
   }
 }
